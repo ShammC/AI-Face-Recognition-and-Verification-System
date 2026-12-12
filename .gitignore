@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Private datasets and biometric data
+datasets/
+research_output/
+face_database/
+*.npz
+*.npy
+*.pkl
+*.joblib
+
+# Model weights and exported models
+*.pth
+*.pt
+*.h5
+*.onnx
+
+# Logs and temporary files
+logs/
+*.log
+.DS_Store
+Thumbs.db
